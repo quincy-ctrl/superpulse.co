@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CKN5Y5WZXH.co.superpulse.palmao"],
+        "components": [
+          {
+            "/": "/e/*",
+            "comment": "In-app event deep links: /e/<palo>, where <palo> is Compás.analyticsId"
+          }
+        ]
+      }
+    ]
+  }
+}

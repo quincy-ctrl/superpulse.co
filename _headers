@@ -1,0 +1,7 @@
+# Apple fetches the app-site-association file without following redirects and
+# requires it as JSON. The site has no extension-based type for it, and the
+# assets fallback would otherwise hand Apple index.html as text/html with a 200,
+# which fails silently — no error anywhere, universal links simply never work.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600
