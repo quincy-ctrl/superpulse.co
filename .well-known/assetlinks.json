@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "co.superpulse.palmao",
+      "sha256_cert_fingerprints": [
+        "D7:6A:25:35:3C:F2:0D:03:1E:54:A9:A5:4D:0E:45:E2:E0:75:88:A7:85:D3:D7:5E:09:39:75:69:E4:D8:C3:85",
+        "6A:57:51:26:B5:73:23:0C:8A:3A:F5:D9:51:DC:7D:0B:A3:E8:C2:FE:3F:1E:43:F6:21:F3:73:4E:9D:28:EF:C5"
+      ]
+    }
+  }
+]

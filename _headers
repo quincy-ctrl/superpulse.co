@@ -5,3 +5,9 @@
 /.well-known/apple-app-site-association
   Content-Type: application/json
   Cache-Control: public, max-age=3600
+
+# Android's counterpart, for the Play Store app. Same terms: JSON, a 200, no
+# redirect. Which paths open the app is decided in its manifest (/e/ only).
+/.well-known/assetlinks.json
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600
